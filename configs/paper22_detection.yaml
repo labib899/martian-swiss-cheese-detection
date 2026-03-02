@@ -1,0 +1,27 @@
+project:
+  output_dir: outputs/paper22_detection
+
+dataset:
+  manifest_csv: data/manifest_paper22.csv
+
+detection:
+  gamma: 1.2
+  canny_threshold1: 40
+  canny_threshold2: 120
+  dilation_kernel: 5
+  dilation_iterations: 1
+  gaussian_kernel: 5
+  erosion_kernel: 3
+  erosion_iterations: 1
+  polygon_epsilon_ratio: 0.01
+  min_component_area_px: 150
+
+sfs:
+  enabled: false
+
+height:
+  enabled: false
+
+run:
+  save_intermediate: false
+  target_scene_ids: []

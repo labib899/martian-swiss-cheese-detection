@@ -1,0 +1,5 @@
+scene_id,segment_id,segment_type,x1,y1,x2,y2
+PSP_004000_0945,seg1,shadow,120,140,170,140
+PSP_004000_0945,seg2,illuminated,180,160,240,160
+ESP_020746_0945,seg3,shadow,130,150,190,150
+ESP_020746_0945,seg4,illuminated,200,180,280,180

@@ -1,0 +1,3 @@
+scene_id,sensor,year,image_path,ground_truth_path,label_path,pixel_size_m,solar_incidence_deg,solar_azimuth_deg
+PSP_004000_0945,HiRISE,2007,data/raw/hirise/PSP_004000_0945/PSP_004000_0945_RED.jpg,,data/raw/hirise/PSP_004000_0945/PSP_004000_0945_RED.LBL,0.25,65.918852,190.316719
+ESP_020746_0945,HiRISE,2010,data/raw/hirise/ESP_020746_0945/ESP_020746_0945_RED.jpg,,data/raw/hirise/ESP_020746_0945/ESP_020746_0945_RED.LBL,0.25,78.698339,184.721541

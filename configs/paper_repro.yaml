@@ -1,0 +1,33 @@
+project:
+  output_dir: outputs/paper_repro
+
+dataset:
+  manifest_csv: data/manifest.csv
+
+detection:
+  gamma: 1.2
+  canny_threshold1: 40
+  canny_threshold2: 120
+  dilation_kernel: 5
+  dilation_iterations: 1
+  gaussian_kernel: 5
+  erosion_kernel: 3
+  erosion_iterations: 1
+  polygon_epsilon_ratio: 0.01
+  min_component_area_px: 150
+
+sfs:
+  enabled: true
+  gradient_scale: 2.0
+  blur_kernel: 5
+  depth_scale: 1.0
+  save_depth_maps: true
+  max_features_per_scene: 3
+
+height:
+  enabled: false
+  segments_csv: data/segments/segments.csv
+
+run:
+  save_intermediate: true
+  target_scene_ids: []
